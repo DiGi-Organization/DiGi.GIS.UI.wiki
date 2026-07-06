@@ -1,5 +1,3 @@
-# DiGi.GIS.UI Wiki
-
 Graphic elements and desktop controls for displaying layered GIS maps, styling shapes, and navigating spatial datasets.
 
 * **Target Framework:** `net10.0-windows`
