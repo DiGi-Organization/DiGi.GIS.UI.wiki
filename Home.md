@@ -2,6 +2,8 @@
 
 Graphic elements and desktop controls for displaying layered GIS maps, styling shapes, and navigating spatial datasets.
 
+* **Target Framework:** `net10.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki)
 *   [DiGi.BDL](https://github.com/ZiolkowskiJakub/DiGi.BDL/wiki)
